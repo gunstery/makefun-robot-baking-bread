@@ -1,10 +1,8 @@
 // One Image: A Friendly Robot Trying to Bake Bread
 // Entry for make.fun bounty u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef
-// The artwork is the image file in this repository:
-// media-generation-a-friendly-round-robot-with-a-0-695e1b40-4c87-4787-b640-b7a54c2a6108.webp
-// A friendly robot baking bread in a cozy kitchen.
-
+// The program entrypoint is main.py, which writes the finished
+// 1024x1024 artwork to /output/entry.png for judging.
 export const title = "A friendly robot baking bread in a cozy kitchen.";
-export const imageFile = "media-generation-a-friendly-round-robot-with-a-0-695e1b40-4c87-4787-b640-b7a54c2a6108.webp";
+export const entrypoint = "main.py"; // writes /output/entry.png
 console.log(title);
-console.log(imageFile);
+console.log(entrypoint);
